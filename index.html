@@ -455,6 +455,33 @@ body.mnav-lock{overflow:hidden}
 .req-hero.vid .req-cap{right:auto;left:10px}
 }
 @media(prefers-reduced-motion:reduce){.mnav,.mnav-in{transition:none}}
+@media(max-width:600px){
+html{scroll-padding-top:0}
+#req{scroll-margin-top:0}
+.req{padding:0 16px 16px;margin:32px calc(-1 * max(5vw, 16px, env(safe-area-inset-left, 0px))) 0;border-radius:0}
+.req-hero,.req-hero.vid{border-radius:0}
+.req-hero,.req-hero.vid{margin:0 -16px 14px}
+.req-hero .req-vid{aspect-ratio:auto;height:76px}
+.req-hero.vid .req-cap{top:8px;left:8px;font-size:11px;padding:3px 6px}
+.req-hero.vid .req-hero-txt{padding:14px 16px 0}
+.req h3{font-size:21px;line-height:1.2;margin:0 0 4px}
+.req-sub{font-size:13px;line-height:1.4;margin:0!important}
+.req-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px}
+.req label{gap:3px;font-size:12px}
+.req input,.req textarea{padding:9px 11px;font-size:16px;border-radius:7px}
+.req textarea{height:56px;min-height:56px;resize:none}
+.req .file{gap:3px}
+.req .file input{padding:7px 8px}
+#req input[type=file]{font-size:12px}
+#req input[type=file]::file-selector-button{height:30px;padding:0 10px;font-size:12px;margin-right:8px}
+.req .agree{margin:10px 0 0;font-size:12px;gap:8px}
+#req input#f-ok,.req .agree input{width:20px;height:20px}
+.req-foot{margin-top:10px;gap:8px}
+.req-foot button{height:48px;font-size:15px}
+.req-alt{font-size:12px;line-height:1.5;margin:8px 0 0!important}
+.req-alt a{padding:0}
+}
+@media(max-width:600px) and (max-height:640px){.req-hero .req-vid,.req-hero.vid .req-cap{display:none}.req-hero.vid .req-hero-txt{padding-top:16px}.req h3{font-size:18px;padding-right:52px}.req-sub{font-size:12px}.req-grid{gap:6px 10px}.req input,.req textarea{padding:8px 10px}.req textarea{height:48px;min-height:48px}.req-foot button{height:44px}}
 </style>
 </head>
 <body>
